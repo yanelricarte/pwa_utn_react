@@ -1,0 +1,18 @@
+.menu{
+    background-color: black;
+}
+.menu ul{
+    display: flex;
+    list-style: none;
+    padding: 1;
+    justify-content: space-around;
+}
+.menu ul li{
+    color: white;
+}
+.menu a{
+    color: white;
+}
+.menu a:hover{
+    color: orange;
+}
